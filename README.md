@@ -27,7 +27,7 @@ kullanılır.
 
 | Ana Sayfa | Ürün Detayı | Beden / Renk Seçimi | Sepet | Hakkında |
 |:---:|:---:|:---:|:---:|:---:|
-| ![Ana Sayfa](screenshots/01_home.png) | ![Ürün Detayı](screenshots/02_detail.png) | ![Beden / Renk](screenshots/03_order.png) | ![Sepet](screenshots/04_cart.png) | ![Hakkında](screenshots/05_about.png) |
+| ![Ana Sayfa](screenshots/01_home.png) | ![Ürün Detayı](screenshots/02_detail.png) | ![Beden / Renk](screenshots/03_order.png) | ![Sepet](screenshots/04_cart_screen.png) | ![Hakkında](screenshots/05_about.png) |
 
 ## Özellikler
 
