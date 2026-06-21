@@ -90,21 +90,3 @@ flutter devices
 flutter analyze        # statik kontroller
 flutter test           # 11 birim test (Product + CartState)
 ```
-
-## GitHub'a Yükleme
-
-1. [GitHub](https://github.com/new) üzerinde **mini-katalog** adında boş bir
-   public repo oluşturun (README, .gitignore veya lisans eklemeyin).
-2. Proje klasöründe:
-
-```bash
-cd mini_katalog
-git add .
-git commit -m "Mini Katalog: Flutter eğitim projesi teslim sürümü"
-git branch -M main
-git remote add origin https://github.com/KULLANICI_ADINIZ/mini-katalog.git
-git push -u origin main
-```
-
-`KULLANICI_ADINIZ` yerine kendi GitHub kullanıcı adınızı yazın. İlk push'ta
-GitHub hesabınızla giriş yapmanız istenebilir.
