@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Klasik Beyaz Tişört",
+    "category": "Tişört",
+    "price": 199.90,
+    "description": "Yumuşak %100 pamuk, geniş kesim ve günlük kullanıma uygun klasik beyaz tişört. Her kombinle uyumlu zamansız bir parça.",
+    "imageAsset": "assets/images/products/tshirt_white.png",
+    "imageUrl": "https://static.bershka.net/assets/public/0e3c/7776/fdbf4105b127/0155aa573671/00069154250-a4o/00069154250-a4o.jpg?ts=1777561199462&w=750",
+    "colors": ["Beyaz", "Siyah", "Gri"],
+    "sizes": ["S", "M", "L", "XL"]
+  },
+  {
+    "id": 2,
+    "name": "Siyah Oversize Tişört",
+    "category": "Tişört",
+    "price": 249.90,
+    "description": "Oversize kesim, kalın pamuklu kumaş ve modern siyah tonu ile sokak stiline yakışan bir tişört.",
+    "imageAsset": "assets/images/products/tshirt_black.png",
+    "imageUrl": "https://static.bershka.net/assets/public/340f/8311/3ddc47c78445/2b9323c69b0a/00077443800-a4o/00077443800-a4o.jpg?ts=1777561220102&w=750",
+    "colors": ["Siyah"],
+    "sizes": ["M", "L", "XL"]
+  },
+  {
+    "id": 3,
+    "name": "Mavi Kot Pantolon",
+    "category": "Pantolon",
+    "price": 599.90,
+    "description": "Slim fit kalıp, esnek denim kumaş ve klasik mavi rengi ile her tarza uyum sağlayan kot pantolon.",
+    "imageAsset": "assets/images/products/jeans_blue.png",
+    "imageUrl": "https://static.bershka.net/assets/public/e573/ef88/6f404406a8b9/80a0fb07d819/05330335428-a4o/05330335428-a4o.jpg?ts=1752738405278&w=375",
+    "colors": ["Mavi", "Lacivert"],
+    "sizes": ["28", "30", "32", "34", "36"]
+  },
+  {
+    "id": 4,
+    "name": "Bej Chino Pantolon",
+    "category": "Pantolon",
+    "price": 549.90,
+    "description": "Klasik chino kesim, yumuşak dokuma kumaş ve sofistike bej tonu. Hem ofis hem günlük kullanım için ideal.",
+    "imageAsset": "assets/images/products/chino_beige.png",
+    "imageUrl": "https://static.bershka.net/assets/public/cac6/6696/b52f4e019db4/c16fe2ec4183/02441054711-a4o/02441054711-a4o.jpg?ts=1779086133092&w=850",
+    "colors": ["Bej", "Haki"],
+    "sizes": ["30", "32", "34", "36"]
+  },
+  {
+    "id": 5,
+    "name": "Spor Ayakkabı Beyaz",
+    "category": "Ayakkabı",
+    "price": 1299.90,
+    "description": "Hafif taban, nefes alabilen örme yüz ve şık beyaz tasarımı ile günlük spor ve sokak stili için sneaker.",
+    "imageAsset": "assets/images/products/sneaker_white.png",
+    "imageUrl": "https://static.bershka.net/assets/public/bdbb/4849/3a7044d49fa6/ab6bf37b2f31/12405764001-a4o/12405764001-a4o.jpg?ts=1760352476773&w=563",
+    "colors": ["Beyaz", "Krem"],
+    "sizes": ["39", "40", "41", "42", "43", "44"]
+  },
+  {
+    "id": 6,
+    "name": "Koşu Ayakkabısı",
+    "category": "Ayakkabı",
+    "price": 1799.90,
+    "description": "Yastıklı taban, esnek üst yüzey ve uzun mesafe koşular için ergonomik destek sunan performans ayakkabısı.",
+    "imageAsset": "assets/images/products/sneaker_run.png",
+    "imageUrl": "https://static.bershka.net/assets/public/33c6/4f04/5bdf445383b2/3296515a9ec2/12322764100-a4o/12322764100-a4o.jpg?ts=1767797990520&w=563",
+    "colors": ["Siyah-Kırmızı", "Lacivert"],
+    "sizes": ["40", "41", "42", "43", "44"]
+  },
+  {
+    "id": 7,
+    "name": "Kapüşonlu Sweatshirt",
+    "category": "Sweatshirt",
+    "price": 749.90,
+    "description": "Polar iç astar, geniş kapüşon ve kanguru cep ile soğuk havalar için rahat bir kapüşonlu sweatshirt.",
+    "imageAsset": "assets/images/products/hoodie_gray.png",
+    "imageUrl": "https://static.bershka.net/assets/public/ebcd/c55d/705d4754997d/c14b319a9370/07368732810-a4o/07368732810-a4o.jpg?ts=1750422054525&w=375",
+    "colors": ["Gri", "Siyah", "Lacivert"],
+    "sizes": ["S", "M", "L", "XL"]
+  },
+  {
+    "id": 8,
+    "name": "Deri Mont",
+    "category": "Ceket",
+    "price": 2499.90,
+    "description": "Suni deri dış yüzey, iç astarlı yaka ve modern dar kesim ile şehirli stile yakışan mevsimlik mont.",
+    "imageAsset": "assets/images/products/jacket_leather.png",
+    "imageUrl": "https://static.bershka.net/assets/public/c43f/0edb/40ee4b9892f9/34128f3afa69/06781047800-a4o/06781047800-a4o.jpg?ts=1750250721984&w=375",
+    "colors": ["Siyah", "Kahverengi"],
+    "sizes": ["M", "L", "XL"]
+  },
+  {
+    "id": 9,
+    "name": "Şişme Mont",
+    "category": "Ceket",
+    "price": 1899.90,
+    "description": "Hafif dolgu, su itici dış kumaş ve fermuarlı yan cepler ile kış için sıcacık bir şişme mont.",
+    "imageAsset": "assets/images/products/jacket_puffer.png",
+    "imageUrl": "https://static.bershka.net/assets/public/6b8f/afa2/e82445f8a219/0d42cf39fec5/06773777800-a4o/06773777800-a4o.jpg?ts=1753716100306&w=375",
+    "colors": ["Lacivert", "Siyah", "Haki"],
+    "sizes": ["S", "M", "L", "XL"]
+  },
+  {
+    "id": 10,
+    "name": "Yün Kazak",
+    "category": "Kazak",
+    "price": 649.90,
+    "description": "Yumuşak yün karışımı, klasik bisiklet yaka ve standart kesim ile sonbahar-kış kombinlerinin vazgeçilmezi.",
+    "imageAsset": "assets/images/products/sweater_wool.png",
+    "imageUrl": "https://static.bershka.net/assets/public/91f6/5e47/dd5c4b4cb5e0/06e906dc43e5/07319686250-a4o/07319686250-a4o.jpg?ts=1752674003964&w=1920",
+    "colors": ["Bordo", "Bej", "Lacivert"],
+    "sizes": ["S", "M", "L", "XL"]
+  }
+]
