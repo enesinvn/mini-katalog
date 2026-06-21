@@ -95,7 +95,7 @@ class CartScreen extends StatelessWidget {
                               );
                           },
                           icon: const Icon(Icons.lock_outline),
-                          label: const Text('Ödemeye Geç (Simülasyon)'),
+                          label: const Text('Ödemeye Geç'),
                         ),
                       ],
                     ),
